@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delizia Restaurant | Fine Dining Experience</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        Delizia
+    </div>
+
+    <nav class="navbar">
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#menu">Menu</a></li>
+
+            <li><a href="#gallery">Gallery</a></li>
+
+            <li><a href="#reservation">Reservation</a></li>
+
+            <li><a href="#reviews">Reviews</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Experience Fine Dining Like Never Before</h1>
+
+        <p>
+            Delicious meals crafted with fresh ingredients,
+            served in a warm and elegant atmosphere.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="btn">Explore Menu</a>
+
+            <a href="#reservation" class="btn-outline">
+                Reserve Table
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section" id="about">
+
+    <div class="section-title">
+
+        <span>About Us</span>
+
+        <h2>Welcome To Delizia Restaurant</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-image">
+
+            <img src="about-page-removebg-preview.png" alt="Restaurant">
+
+        </div>
+
+        <div class="about-content">
+
+            <h3>Fresh Ingredients. Amazing Taste.</h3>
+
+            <p>
+
+                We serve handcrafted meals made from fresh,
+                locally sourced ingredients.
+
+                Whether you're celebrating a special occasion,
+                having a business lunch,
+                or enjoying dinner with family,
+                Delizia offers an unforgettable dining experience.
+
+            </p>
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <h2>15+</h2>
+
+                    <p>Years Experience</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>120+</h2>
+
+                    <p>Menu Items</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>25k+</h2>
+
+                    <p>Happy Customers</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MENU ================= -->
+
+<section class="menu section" id="menu">
+
+    <div class="section-title">
+
+        <span>Our Menu</span>
+
+        <h2>Popular Dishes</h2>
+
+    </div>
+
+    <div class="menu-filter">
+
+    <button class="filter-btn active" data-filter="all">All</button>
+
+    <button class="filter-btn" data-filter="breakfast">
+        Breakfast
+    </button>
+
+    <button class="filter-btn" data-filter="lunch">
+        Lunch
+    </button>
+
+    <button class="filter-btn" data-filter="dinner">
+        Dinner
+    </button>
+
+    <button class="filter-btn" data-filter="dessert">
+        Dessert
+    </button>
+
+</div>
+
+    <div class="menu-container">
+
+        <!-- Item -->
+
+        <div class="menu-card breakfast" data-category="breakfast">
+
+            <img src="one.jpg" alt="">
+
+            <h3>English Breakfast</h3>
+
+            <p>Fresh eggs, bacon, toast and coffee.</p>
+
+            <span>₦6,500</span>
+
+        </div>
+
+        <div class="menu-card lunch" data-category="lunch">
+
+            <img src="two.jpg" alt="">
+
+            <h3>Grilled Chicken</h3>
+
+            <p>Served with fries and vegetables.</p>
+
+            <span>₦8,000</span>
+
+        </div>
+
+        <div class="menu-card dinner"  data-category="dinner">
+
+            <img src="three.jpg" alt="">
+
+            <h3>Steak Special</h3>
+
+            <p>Premium steak cooked to perfection.</p>
+
+            <span>₦12,000</span>
+
+        </div>
+
+        <div class="menu-card dessert" data-category="dessert">
+
+            <img src="four.jpg" alt="">
+
+            <h3>Chocolate Cake</h3>
+
+            <p>Rich chocolate served with ice cream.</p>
+
+            <span>₦4,000</span>
+
+        </div>
+
+        <div class="menu-card lunch" data-category="lunch">
+
+            <img src="five.jpg" alt="">
+
+            <h3>Seafood Pasta</h3>
+
+            <p>Creamy pasta with shrimp.</p>
+
+            <span>₦9,500</span>
+
+        </div>
+
+        <div class="menu-card dinner" data-category="dinner">
+
+            <img src="six.jpg" alt="">
+
+            <h3>Grilled Salmon</h3>
+
+            <p>Fresh salmon with mashed potatoes.</p>
+
+            <span>₦13,500</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery section" id="gallery">
+
+    <div class="section-title">
+
+        <span>Gallery</span>
+
+        <h2>Our Delicious Meals</h2>
+
+    </div>
+
+    <div class="gallery-container">
+
+        <img src="one.jpg" alt="">
+
+        <img src="two.jpg" alt="">
+
+        <img src="three.jpg" alt="">
+
+        <img src="four.jpg" alt="">
+
+        <img src="five.jpg" alt="">
+
+        <img src="six.jpg" alt="">
+
+    </div>
+
+</section>
+
+<!-- ================= RESERVATION ================= -->
+
+<section class="reservation section" id="reservation">
+
+    <div class="section-title">
+
+        <span>Reservation</span>
+
+        <h2>Book A Table</h2>
+
+    </div>
+
+    <form class="reservation-form" id="contact-form">
+
+        <input type="text"
+            placeholder="Full Name"
+            required name="name">
+
+        <input type="email"
+            placeholder="Email Address"
+            required name="email">
+
+        <input type="tel"
+            placeholder="Phone Number"
+            required name="phone">
+
+        <input type="date"
+            required name="day">
+
+        <input type="time"
+            required name="time">
+
+        <select name="no of person">
+
+            <option>1 Person</option>
+
+            <option>2 Persons</option>
+
+            <option>4 Persons</option>
+
+            <option>6 Persons</option>
+
+            <option>8+ Persons</option>
+
+        </select>
+
+        <textarea
+            placeholder="Special Request"
+            rows="5" name="message"></textarea>
+
+        <button type="submit" class="btn">
+
+            Reserve Now
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ================= REVIEWS ================= -->
+
+<section class="reviews section" id="reviews">
+
+    <div class="section-title">
+
+        <span>Testimonials</span>
+
+        <h2>What Our Customers Say</h2>
+
+    </div>
+
+    <div class="review-container">
+
+        <div class="review-card">
+
+            <img src="review5-compressed.jpg" alt="">
+
+            <h3>Sarah Johnson</h3>
+
+            <div class="stars">
+
+                ★★★★★
+
+            </div>
+
+            <p>
+
+                The food was amazing and the atmosphere
+                made the evening unforgettable.
+
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <img src="review3-compressed.jpg" alt="">
+
+            <h3>Michael Brown</h3>
+
+            <div class="stars">
+
+                ★★★★★
+
+            </div>
+
+            <p>
+
+                Delicious meals and outstanding customer
+                service. Highly recommended.
+
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <img src="review4-compressed.jpg" alt="">
+
+            <h3>Emily Smith</h3>
+
+            <div class="stars">
+
+                ★★★★★
+
+            </div>
+
+            <p>
+
+                One of the best restaurants I've visited.
+                I'll definitely come back.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact section" id="contact">
+
+    <div class="section-title">
+
+        <span>Contact</span>
+
+        <h2>Visit Us</h2>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Contact Information</h3>
+
+            <p>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                25 Victoria Island, Lagos, Nigeria
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                +234 800 123 4567
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                info@delizia.com
+
+            </p>
+
+            <div class="socials">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps?q=Victoria+Island+Lagos&output=embed"
+                loading="lazy"
+                allowfullscreen="">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>Delizia Restaurant</h2>
+
+        <p>
+            Delicious food, elegant ambience,
+            unforgettable moments.
+        </p>
+
+        <p>
+
+            © 2026 Delizia Restaurant.
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script type="text/javascript"
+src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+
+<script>
+   emailjs.init({
+      publicKey: "N2IZgeaumsrzxbhNk",
+   });
+</script>
+
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1262 @@
+/* ===================================
+   GOOGLE FONT
+=================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===================================
+   CSS VARIABLES
+=================================== */
+:root{
+
+    --primary:#d62828;
+    --secondary:#f77f00;
+    --dark:#111111;
+    --dark-light:#222222;
+    --white:#ffffff;
+    --gray:#777777;
+    --light:#f8f8f8;
+    --border:#e5e5e5;
+
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --transition:.35s ease;
+
+    --radius:12px;
+    --max-width:1200px;
+
+}
+
+/* ===================================
+   RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--white);
+    color:var(--dark);
+    line-height:1.7;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+ul{
+    list-style:none;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+textarea{
+    font-family:inherit;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.container{
+    max-width:var(--max-width);
+    margin:auto;
+}
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    color:var(--primary);
+    font-size:15px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-weight:600;
+
+}
+
+.section-title h2{
+
+    margin-top:10px;
+    font-size:42px;
+    font-weight:700;
+
+}
+
+.btn{
+
+    display:inline-block;
+    background:var(--primary);
+    color:white;
+    padding:14px 34px;
+    border-radius:40px;
+    transition:var(--transition);
+    font-weight:600;
+
+}
+
+.btn:hover{
+
+    background:var(--secondary);
+    transform:translateY(-3px);
+
+}
+
+.btn-outline{
+
+    border:2px solid white;
+    color:white;
+    padding:14px 34px;
+    border-radius:40px;
+    transition:.3s;
+
+}
+
+.btn-outline:hover{
+
+    background:white;
+    color:var(--primary);
+
+}
+
+/* ===================================
+   HEADER
+=================================== */
+
+header{
+    display: flex;
+    padding: 5px;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    transition:.3s;
+
+}
+
+
+header.active{
+
+    background:white;
+    box-shadow:var(--shadow);
+
+}
+
+.navbar{
+
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 20px;
+
+}
+
+.logo{
+
+    font-size:32px;
+    font-weight:700;
+    color:white;
+
+}
+
+header.active .logo{
+
+    color:var(--primary);
+
+}
+
+.logo span{
+
+    color:var(--secondary);
+
+}
+
+.nav-links{
+
+    display:flex;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    color:white;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+header.active .nav-links a{
+
+    color:var(--dark);
+
+}
+
+.nav-links a:hover{
+
+    color:var(--secondary);
+
+}
+
+.menu-btn{
+
+    display:none;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+
+}
+
+header.active .menu-btn{
+
+    color:var(--dark);
+
+}
+
+/* ===================================
+   HERO SECTION
+=================================== */
+
+.hero{
+
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("../images/hero.jpg") center/cover no-repeat;
+
+    display:flex;
+    align-items:center;
+    color:white;
+
+}
+
+.hero-content{
+
+    max-width:700px;
+
+}
+
+.hero h1{
+
+    font-size:70px;
+    line-height:1.1;
+    margin-bottom:25px;
+    font-weight:800;
+
+}
+
+.hero p{
+
+    font-size:18px;
+    color:#ddd;
+    margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+
+}
+
+/* Hero Stats */
+
+.hero-stats{
+
+    margin-top:60px;
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+
+}
+
+.stats{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+.hero-stats div h3{
+
+    font-size:34px;
+    color:var(--secondary);
+
+}
+
+.hero-stats div p{
+
+    color:#ddd;
+    font-size:15px;
+
+}
+
+/* ===================================
+   ABOUT PAGE
+=================================== */
+.about-image{
+    background-color: var(--gray);
+}
+.about-image img{
+    width: 70%;
+    height: 20%;
+    margin: auto;
+}
+
+
+/* ===================================
+   FOOD GALLERY
+=================================== */
+
+.gallery{
+
+    background:var(--light);
+
+}
+
+.gallery-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+
+}
+
+.gallery-container{
+
+    overflow:hidden;
+    border-radius:var(--radius);
+    position:relative;
+    cursor:pointer;
+    box-shadow:var(--shadow);
+
+}
+
+.gallery-container img{
+
+    height:300px;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.gallery-container img:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+.gallery-item{
+
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    transition:.4s;
+
+}
+
+.gallery-item:hover .gallery-overlay{
+
+    opacity:1;
+
+}
+
+.gallery-overlay h3{
+
+    color:white;
+    font-size:28px;
+    letter-spacing:1px;
+
+}*/
+
+/* ===================================
+   SIMPLE ANIMATIONS
+=================================== */
+
+.fade-up{
+
+    opacity:0;
+    transform:translateY(40px);
+    transition:.7s;
+
+}
+
+.fade-up.show{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+/* ===================================
+   SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eee;
+
+}
+/* ===================================
+   ONLINE MENU
+=================================== */
+
+.menu{
+    background:#fff;
+}
+
+.menu-filter{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:45px;
+}
+
+.menu-filter button{
+    border:none;
+    background:#f5f5f5;
+    padding:12px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.menu-filter button:hover,
+.menu-filter .active{
+    background:var(--primary);
+    color:#fff;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.menu-card{
+    display:flex;
+    gap:18px;
+    background:#fff;
+    border-radius:15px;
+    padding:18px;
+    box-shadow:var(--shadow);
+    transition:.35s;
+}
+
+.menu-card:hover{
+    transform:translateY(-8px);
+}
+
+.menu-card img{
+    width:110px;
+    height:110px;
+    border-radius:12px;
+    object-fit:cover;
+}
+
+.menu-content{
+    flex:1;
+}
+
+.menu-content h3{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:8px;
+    font-size:20px;
+}
+
+.menu-content span{
+    color:var(--primary);
+    font-weight:700;
+}
+
+.menu-content p{
+    color:var(--gray);
+    font-size:15px;
+}
+
+/* ===================================
+   RESERVATION
+=================================== */
+
+.reservation{
+    background:linear-gradient(rgba(0,0,0,.75),
+    rgba(0,0,0,.75)),
+    url("reservation\ page-compressed.jpg") center/cover;
+    color:#fff;
+}
+
+.reservation-wrapper{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:50px;
+    align-items:center;
+}
+
+.reservation-info h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.reservation-info p{
+    color:#ddd;
+}
+
+.reservation-form{
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:18px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+.reservation-form textarea{
+    resize:none;
+    height:120px;
+}
+
+.reservation-form button{
+    width:100%;
+    border:none;
+    cursor:pointer;
+}
+
+/* ===================================
+   TESTIMONIALS
+=================================== */
+
+.testimonials{
+    background:var(--light);
+}
+
+.review-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.review-container{
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+    transition:.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+}
+
+.testimonial-card img{
+    width:75px;
+    height:75px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.review-card p{
+    margin-top:20px;
+}
+
+.stars{
+    color:#ffc107;
+    margin-top:15px;
+}
+
+/* ===================================
+   CONTACT
+=================================== */
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:45px;
+}
+
+.contact-info h3{
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.contact-info p{
+    margin-bottom:18px;
+    color:var(--gray);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:18px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+.contact-form textarea{
+    height:140px;
+    resize:none;
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+}
+
+/* Google Map */
+
+.map{
+    margin-top:50px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+}
+
+.map iframe{
+    width:100%;
+    height:420px;
+    border:0;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+footer{
+    background:#111;
+    color:#ddd;
+    padding:70px 8% 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+}
+
+.footer-logo{
+    font-size:30px;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.footer-links li{
+    margin-bottom:12px;
+}
+
+.footer-links a{
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:var(--secondary);
+}
+
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.social-icons a{
+    width:42px;
+    height:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#222;
+    border-radius:50%;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:var(--primary);
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:55px;
+    padding-top:20px;
+    border-top:1px solid #333;
+    color:#999;
+    font-size:14px;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:992px){
+
+    .hero h1{
+        font-size:55px;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .reservation-info h2{
+        font-size:34px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    section{
+        padding:80px 6%;
+    }
+
+    .nav-links{
+        position:fixed;
+        top:80px;
+        right:-100%;
+        width:280px;
+        height:100vh;
+        background:#fff;
+        flex-direction:column;
+        align-items:center;
+        justify-content:flex-start;
+        padding-top:40px;
+        transition:.4s;
+        box-shadow:var(--shadow);
+    }
+
+    .nav-links.active{
+        right:0;
+    }
+
+    .nav-links a{
+        color:#111 !important;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero-stats{
+        justify-content:center;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .section-title h2{
+        font-size:28px;
+    }
+
+    .booking-form{
+        padding:25px;
+    }
+
+    .menu-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .menu-card img{
+        width:100%;
+        height:220px;
+    }
+
+    .menu-content h3{
+        flex-direction:column;
+        gap:8px;
+    }
+
+}
+
+/*=========================================
+    HOVER EFFECTS
+=========================================*/
+
+.menu-card,
+.gallery-item,
+.testimonial-card,
+.btn,
+.social-icons a{
+    transition:all .35s ease;
+}
+
+.menu-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+}
+
+.gallery-item:hover{
+    transform:translateY(-8px);
+}
+
+.testimonial-card:hover{
+    transform:translateY(-10px);
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.social-icons a:hover{
+    transform:rotate(360deg);
+}
+
+/*=========================================
+    IMAGE ZOOM
+=========================================*/
+
+.gallery-item{
+    overflow:hidden;
+}
+
+.gallery-item img{
+    transition:.6s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.12);
+}
+
+.menu-card img{
+    transition:.5s;
+}
+
+.menu-card:hover img{
+    transform:scale(1.05);
+}
+
+/*=========================================
+    NAVIGATION LINK
+=========================================*/
+
+.nav-links a{
+    position:relative;
+}
+
+.nav-links a::after{
+
+    content:"";
+    position:absolute;
+    width:0;
+    left:0;
+    bottom:-6px;
+    height:2px;
+    background:var(--secondary);
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/*=========================================
+    FORM EFFECTS
+=========================================*/
+
+.booking-form input:focus,
+.booking-form textarea:focus,
+.booking-form select:focus,
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border:1px solid var(--primary);
+    box-shadow:0 0 10px rgba(214,40,40,.15);
+
+}
+
+.booking-form button,
+.contact-form button{
+
+    transition:.35s;
+
+}
+
+.booking-form button:hover,
+.contact-form button:hover{
+
+    letter-spacing:1px;
+
+}
+
+/*=========================================
+    SECTION DIVIDER
+=========================================*/
+
+section{
+
+    position:relative;
+
+}
+
+section::after{
+
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:120px;
+    height:2px;
+    background:#f2f2f2;
+
+}
+
+footer::after{
+
+    display:none;
+
+}
+
+/*=========================================
+    BACK TO TOP BUTTON
+=========================================*/
+
+#topBtn{
+
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:var(--primary);
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    z-index:999;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+    transition:.35s;
+
+}
+
+#topBtn:hover{
+
+    background:var(--secondary);
+    transform:translateY(-5px);
+
+}
+
+/*=========================================
+    PRELOADER
+=========================================*/
+
+.loader{
+
+    position:fixed;
+    inset:0;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+
+}
+
+.loader::before{
+
+    content:"";
+    width:70px;
+    height:70px;
+    border:8px solid #eee;
+    border-top:8px solid var(--primary);
+    border-radius:50%;
+    animation:spin .8s linear infinite;
+
+}
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+/*=========================================
+    FLOATING ANIMATION
+=========================================*/
+
+.float{
+
+    animation:float 3s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+    FADE ANIMATION
+=========================================*/
+
+.fade{
+
+    animation:fade .8s ease;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+    SELECTION
+=========================================*/
+
+::selection{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+/*=========================================
+    PLACEHOLDER
+=========================================*/
+
+::placeholder{
+
+    color:#999;
+
+}
+
+/*=========================================
+    RESPONSIVE
+=========================================*/
+
+@media(max-width:1200px){
+
+    .container{
+
+        width:95%;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .hero h1{
+
+        font-size:52px;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+    }
+
+    .reservation-wrapper,
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    section{
+
+        padding:80px 25px;
+
+    }
+
+    .hero{
+
+        text-align:center;
+
+    }
+
+    .hero h1{
+
+        font-size:40px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .menu-grid,
+    .gallery-grid,
+    .testimonial-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+        text-align:center;
+
+    }
+
+    .social-icons{
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero h1{
+
+        font-size:32px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    .btn{
+
+        width:100%;
+        text-align:center;
+
+    }
+
+    .menu-card{
+
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+
+    }
+
+    .menu-card img{
+
+        width:100%;
+        height:220px;
+
+    }
+
+    .hero-stats{
+
+        gap:20px;
+
+    }
+
+}
